@@ -1,0 +1,22 @@
+{
+  "name": "void-nav",
+  "version": "1.0.0",
+  "description": "A premium, hover-triggered animated navigation bar with logo-drop and horizontal expansion.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "navbar",
+    "animation",
+    "web-components",
+    "navigation",
+    "ui"
+  ],
+  "author": "frqme",
+  "license": "CC-BY-NC-4.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/void-nav.git"
+  }
+}
